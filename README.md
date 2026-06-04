@@ -54,11 +54,10 @@ What does not change: the four layers, the energy substrate, the separation betw
 
 ## Quick Start
 
-1. Clone this repo, or give your agent a direct link to `athanor_install_guide.md`.
-2. Pick where Athanor should live on your machine, or let the agent create a new folder.
-3. Paste this:
+1. Open an AI agent that can read and write local files (Cursor, Claude Code/Cowork, Codex, or similar). Pick where Athanor should live, or let the agent create a folder.
+2. Paste this:
 
-   > Set up Athanor for me using `athanor_install_guide.md`. Follow the guide step by step. Ask me for choices when needed. Keep the chat concise and write files to disk.
+   > Set up Athanor for me using the install guide at `https://raw.githubusercontent.com/amrubchenko/athanor/refs/heads/main/athanor_install_guide.md` . Follow the guide step by step. Ask me for choices when needed. Keep the chat concise and write files to disk.
 
 Default install takes about **15-20 minutes** and needs no documents. But feeding it material gives a much better first draft, so it's **recommended** if you have anything ready. Almost any signal about you works: exported AI chats, journal entries, calendar exports, bank transactions, social media posts, chat logs, a CV, even a dating profile. Quantity beats curation - one document is enough to start, and you can drop in more anytime. Starting from material usually adds **15-60 minutes** depending on volume.
 
